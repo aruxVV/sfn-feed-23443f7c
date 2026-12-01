@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "Cursor is now Grok Build (SpaceXSI; vendor)",
+   "https://grok.com/news/cursor-is-now-grok-build"
+  ],
+  [
+   "How to build a no-slop software factory: 14 lessons (Adam Gold, X article)",
+   "https://x.com/AdamGolds/status/2127724072268087551"
+  ],
+  [
+   "Self-hosted software development factory (Dmitry Kudryavtsev)",
+   "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+  ],
+  [
+   "How I self-host my agent factory (Ajay Chavda)",
+   "https://ajaychavda.com/blog/offload-the-commands-not-the-agents"
+  ],
+  [
+   "codeagent: a software factory built from three skill collections (Pongsak Khamdee)",
+   "https://pkhamdee.blog/2026/11/30/codeagent-a-software-factory-built-from-three-skill-collections-demonstrated-on-popzite/"
+  ],
+  [
+   "A software factory that improves itself (Sambalicious, DEV)",
+   "https://dev.to/sambalicious/a-software-factory-that-improves-itself-2ag1"
+  ],
+  [
+   "How effective are Cold Reads for Agentic Review? (jonathannen.com)",
+   "https://jonathannen.com/cold-cases/"
+  ],
+  [
+   "Don't just have agents review your code, make them run it (Ryan McCue)",
+   "https://ryanmccue.ca/writing/dont-just-review-make-agents-run-it/"
+  ],
+  [
+   "The Exponential Rise of Agent Instruction Files (Reshabh K Sharma, UW)",
+   "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html"
+  ],
+  [
+   "GitHub: pull_request_target blocked by default from December 2 (reminder)",
+   "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2"
+  ],
+  [
+   "GitHub changelog: npm batch approval releases for staged packages",
+   "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages"
+  ],
+  [
+   "GitHub changelog: Code Quality enablement and disablement fixes",
+   "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes"
+  ],
+  [
+   "GitHub changelog: deprecating redirect URI fragments for OAuth and GitHub Apps",
+   "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps"
+  ],
+  [
+   "Symphony: sandboxed coding agents you manage like tickets (Show HN)",
+   "https://symphony.stavros.io"
+  ],
+  [
+   "From one Claude Code session to a team of agents (RJ Corwin)",
+   "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+  ]
+ ],
+ "title": "Trust Is the Output",
+ "description": "Cursor is now Grok Build (vendor; tag @Build instead of @Cursor from 7 Dec), Adam Gold's 14 lessons from a factory that now writes ~90% of his team's code, Dmitry Kudryavtsev's self-hosted factory and Ajay Chavda's reply (93,500 offloaded commands, orchestrator was 65% of spend), Pongsak Khamdee's codeagent (verify found 18 bugs per-ticket review passed), Sambalicious's self-improving factory and its auto-merge rules, cold reads over 1,894 PRs, Ryan McCue on making agents run the app, and the rise of AGENTS.md files. Plus GitHub changelog items and a risk-tier policy file idea for your bots."
+}
