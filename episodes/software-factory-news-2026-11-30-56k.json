@@ -1,0 +1,30 @@
+{
+ "sources": [
+  [
+   "From Vibe Coding to Software Factory (Jan Smrčka; codetiller is his own open-source project)",
+   "https://www.jansmrcka.dev/blog/from-vibe-coding-to-software-factory"
+  ],
+  [
+   "A code factory that stops coding agents grading themselves (Dominic Plouffe; yaaf is his own open-source project)",
+   "https://dplouffe.ca/2026/11/29/code-factory-coding-agents/"
+  ],
+  [
+   "Rules, Reminders, and Scripted Checks for a Team of Coding Agents (William M. Mongan)",
+   "https://www.billmongan.com/posts/2026/11/agent-team-rules-and-checks/"
+  ],
+  [
+   "AI Coding Agents in a Large Codebase: Fix the Code, Not the Agent (Clint Johnson)",
+   "https://www.clint-johnson.com/articles/ai-coding-agents-large-codebase"
+  ],
+  [
+   "Coding-agent setup: models, reviews and CI (hackers&wizards, consultancy)",
+   "https://www.hackersandwizards.dev/blog/2026/agentic-coding-setup/"
+  ],
+  [
+   "How to make your software factory's context lake smarter with every run (Michael Douglas, Port; vendor)",
+   "https://www.port.io/blog/software-factory-context-lake"
+  ]
+ ],
+ "title": "Nothing Worth Stealing",
+ "description": "Agents as untrusted workers and tests they cannot weaken: Jan Smrčka's codetiller factory (a model gateway, and a self-improvement loop that went from 67% to 92% on training tasks but zero on holdout), Dominic Plouffe's yaaf code factory holding a green PR that deleted assertions, William Mongan's thirteen-agent fleet with one permission function and scheduled context resets, Clint Johnson's per-module first-pass acceptance, hackers&wizards' cross-family review and one-gate-per-deploy CI, and Port's Lessons Memory (vendor). Plus a weakened-test gate idea for your bots."
+}
