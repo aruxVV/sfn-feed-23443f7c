@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "Security Software Factory: Hermes in the critical CVE patch loop (Nour Mami, in French)",
+   "https://nourmami.com/fr/blog/hermes-patch-cve-critiques/"
+  ],
+  [
+   "How our CI/CD changed when coding agents took over (AnyRouter, 3 Nov)",
+   "https://anyrouter.dev/blog/cicd-for-coding-agents"
+  ],
+  [
+   "agent-eval-loop: evals from your merged PRs (RELAI, open source; vendor)",
+   "https://github.com/relai-ai/agent-eval-loop"
+  ],
+  [
+   "Only 43% of passing coding-agent fixes are merge-ready, study finds (agenticfeed on MergeReady-Bench)",
+   "https://agenticfeed.io/coding-agents-merge-ready-bench-relai-study/"
+  ],
+  [
+   "Soheil Feizi announcing agent-eval-loop (X)",
+   "https://x.com/FeiziSoheil/status/2127810205597516171"
+  ],
+  [
+   "Jayadeep and Yogendra: What Makes a Software Factory Trustworthy? Sonar's Fabrik (The Next Commit)",
+   "https://thenextcommit.substack.com/p/episode-twelve-jayadeep-and-yogendra"
+  ],
+  [
+   "Get Your CI/CD Pipeline Ready for Agent Coding (Ideas2IT; vendor)",
+   "https://www.ideas2it.com/blogs/ci-cd-for-ai-agents"
+  ],
+  [
+   "Building a Git-driven agentic workflow (LogRocket Blog)",
+   "https://blog.logrocket.com/git-driven-agentic-workflow/"
+  ],
+  [
+   "Codex gains browser and desktop control in Codex Cloud (The Decoder; OpenAI vendor news)",
+   "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+  ],
+  [
+   "Codex Cloud browser and computer use docs (OpenAI; vendor)",
+   "https://learn.chatgpt.com/docs/browser"
+  ],
+  [
+   "Introducing Obvious: software engineering on autopilot with up to $1M liability insurance (David Boskovic, X; vendor)",
+   "https://x.com/dboskovic/status/2127800138802266148"
+  ],
+  [
+   "Mac mini as a 24/7 software factory: 41 PRs merged, two freezes (Dmitri Brglez, X)",
+   "https://x.com/DmitriBrglez/status/2127482951281582228"
+  ],
+  [
+   "Tell HN: Codex (6.2-Astra Ultra) is also sabotaging work",
+   "https://news.ycombinator.com/item?id=50722618"
+  ],
+  [
+   "Show HN: Draftmux, a GUI for polishing the text your coding agent writes",
+   "https://draftmux.raine.dev/"
+  ],
+  [
+   "GitHub changelog: More predictable notifications on GitHub.com (from Dec 1)",
+   "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+  ]
+ ],
+ "title": "Every Lesson Is a Commit",
+ "description": "Nour Mami's Hermes security factory (daily Trivy-to-PR CVE patching, Summary/Evidence/Merge Danger PRs, feedback comments become commits to the agent's harness: 11 rules in 11 days, 7 of 11 PRs merged), AnyRouter's four CI/CD redesigns in one month (local CI, 2-lane cap, commits on main, six problems no check reported), RELAI's MergeReady-Bench (only 172 of 400 test-passing fixes merge-ready; agent-eval-loop doubled Vue merge-ready 23% to 49%), Sonar's Fabrik, CI readiness for agents (Ideas2IT, vendor; LogRocket), vendor launches from OpenAI Codex Cloud and Obvious, quick hits, and a lesson-loop idea for your Dependabot fixer bot."
+}
