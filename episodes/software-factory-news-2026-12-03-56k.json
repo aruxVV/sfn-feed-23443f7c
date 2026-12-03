@@ -1,0 +1,50 @@
+{
+ "sources": [
+  [
+   "The AI Software Factory: Verification Is the Factory (Jason Newell, MAX Research Collective)",
+   "https://www.maxresearchcollective.com/articles/the-ai-software-factory.html"
+  ],
+  [
+   "My Take on a Software Factory (Ryan Peacan)",
+   "https://ryanpeacan.com/blog/software-factory/"
+  ],
+  [
+   "AI-Native SDLC, Measured: 48 Agent Pull Requests Replayed Through Its Own Gates (Manish Tiwari, Lamplit Labs; vendor)",
+   "https://blogs.lamplitlabs.com/posts/ai-native-sdlc-agent-prs-measured/"
+  ],
+  [
+   "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug (arXiv 2612.02421)",
+   "https://arxiv.org/abs/2612.02421"
+  ],
+  [
+   "Green CI Trap: Agents Pass CI and Hide Real Bugs (explainx.ai summary of the paper)",
+   "https://explainx.ai/blog/green-ci-swallowed-errors-llm-agents-ci-warnings-december-2026"
+  ],
+  [
+   "Subminute CI (Moab Engineering)",
+   "https://engineering.moab.com/posts/subminute-ci/"
+  ],
+  [
+   "Subminute CI discussion (Hacker News)",
+   "https://news.ycombinator.com/item?id=50732761"
+  ],
+  [
+   "Factory Blueprints: defining software factories as code (Warp; vendor)",
+   "https://www.warp.dev/blog/factory-blueprints-a-new-format-for-defining-software-factories-as-code"
+  ],
+  [
+   "AWS Greenlight: automated reasoning rules agents can't work around (Amazon; vendor)",
+   "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+  ],
+  [
+   "Agent Harnesses Need Their eBPF (Ron Yifeng Wang and Aditya Akella, UT Infra AI)",
+   "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+  ],
+  [
+   "GitHub changelog: Per-model token breakdown in the AI usage REST API",
+   "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+  ]
+ ],
+ "title": "Could Not Look",
+ "description": "MAX Research Collective's Verification Is the Factory (3,332 agent PRs across 9 repos; every gate gets pass/fail/could-not-look, merge-on-green as a required check, 1,151-entry failure ledgers, prove each guard by breaking it), Ryan Peacan's one-person factory (146 jobs, six-line definition of done, cross-model adversarial reviewer, two review passes then a human: only 4 of 45 third-pass reviews found anything), Lamplit Labs replaying 48 agent PRs (78% of lead time was finished branches waiting; main red 3 times with no red agent branch; vendor), the Green CI, Swallowed Errors paper (agents clear lint warnings but keep the bug; contract tests fix it), Moab's subminute CI, quick hits on Warp Factory Blueprints, AWS Greenlight, the ext verified harness and GitHub's per-model token API, and a could-not-look idea for your bots."
+}
