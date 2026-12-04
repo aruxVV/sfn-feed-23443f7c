@@ -1,0 +1,62 @@
+{
+ "sources": [
+  [
+   "After a year of tinkering, my factory is finally running smoothly (Steve Yegge on X)",
+   "https://x.com/Steve_Yegge/status/2127977854944288923"
+  ],
+  [
+   "Steve Yegge factory post discussion (Hacker News)",
+   "https://news.ycombinator.com/item?id=50736864"
+  ],
+  [
+   "I Merged an AI Agent's PRs Without Review for a Week (Kazu, DEV)",
+   "https://dev.to/shinagawa-web/i-merged-an-ai-agents-prs-without-review-for-a-week-judged-by-tests-the-agent-cant-change-2336"
+  ],
+  [
+   "Autonomous software with Claude Code: 2,860 PRs in 45 days (Taylan Derinbay, DEV)",
+   "https://dev.to/taylan/autonomous-software-with-claude-code-2860-prs-in-45-days-2k7g"
+  ],
+  [
+   "Autonomous software with Claude Code (Taylan Derinbay, original on derinbay.com)",
+   "https://derinbay.com/en/posts/autonomous-software-with-claude-code"
+  ],
+  [
+   "How We Ship 8,700+ AI-Generated PRs Without Breaking Production (Karishma Shah, BuiltWithAI)",
+   "https://builtwithai.in/how-we-build/ai-pr-workflow"
+  ],
+  [
+   "How I Stopped Dreading 9000-Line PRs and Remain the Engineer (Edward Anderson, Doximity)",
+   "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer"
+  ],
+  [
+   "Building a software factory on Neon (Russ Dias, Neon; vendor)",
+   "https://neon.com/blog/building-a-software-factory-on-neon"
+  ],
+  [
+   "5 Months Building With AI (James Stryker, DrawSolve founder)",
+   "https://drawsolve.com/blog/building-with-ai"
+  ],
+  [
+   "The agentic software factory: Building the floor (Adron Hall, Composite Code)",
+   "https://compositecode.blog/2026/12/03/agentic-software-factory-building-the-floor/"
+  ],
+  [
+   "GitHub changelog: Copilot code review dependency vulnerability and license compliance scans",
+   "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+  ],
+  [
+   "GitHub changelog: Copilot server-to-server authentication is generally available",
+   "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+  ],
+  [
+   "GitHub changelog: Pull request Overview updates for comments and reviews",
+   "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+  ],
+  [
+   "Rex is now available to everyone (Superlogical; vendor)",
+   "https://www.superlogical.com/updates/rex-available-to-everyone"
+  ]
+ ],
+ "title": "The Last Constraint",
+ "description": "Steve Yegge's sixth factory (half a trillion tokens, 22 Claude Ultra plans down to 11, several hundred items blocked only on him: keyboard, taste and accountability gates; attention is the last constraint), Kazu's twinx week of unreviewed agent merges (182 PRs, no reverts, tests run from main's harness in a container, 99% of added lines must be executed), Taylan Derinbay's next 45 days (2,860 PRs, 106 sessions he didn't start, one morning Telegram message of decisions, watchdog fixes), BuiltWithAI's 8,793 agent PRs and the Claims Ledger, Doximity's /cr review skill (20-30 reviews a week vs 6.8), Neon's vendor factory with an orchestrator in plain code, quick hits on DrawSolve, Adron Hall, GitHub Copilot dependency scans and server-to-server auth, and Rex (vendor), plus a needs-Andrew inbox idea for your bots."
+}
