@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "How a Dozen Builders Merge Without Me (Dendro Logic)",
+   "https://dendro-logic.com/engineering/how-a-dozen-builders-merge-without-me/"
+  ],
+  [
+   "Never push without proof: near misses from building an unattended CI agent (Darshan P Pawar, DEV)",
+   "https://dev.to/darshanpawar7/never-push-without-proof-near-misses-from-building-an-unattended-ci-agent-40pc"
+  ],
+  [
+   "Tutorial: cockpit, second brain, Hermes and a software factory on one VPS (Kiruban)",
+   "https://blog.kiruban.fr/en/posts/tutorial-cockpit-brain-hermes-software-factory"
+  ],
+  [
+   "Show HN: Maity, control center and sandboxed runner for coding agent fleets (Hacker News)",
+   "https://news.ycombinator.com/item?id=50759243"
+  ],
+  [
+   "Giving coding agents a foundation instead of a scripted workflow (Darkø Tasevski, DEV)",
+   "https://dev.to/puritanic/giving-coding-agents-a-foundation-instead-of-a-scripted-workflow-58ao"
+  ],
+  [
+   "Multiplayer Agents Everywhere you Work (Grok Build changelog; vendor)",
+   "https://cursor.com/changelog/multiplayer-slack"
+  ],
+  [
+   "GitHub changelog: Repository code coverage view is now in public preview",
+   "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
+  ],
+  [
+   "GitHub changelog: New GitHub Apps and OAuth apps require expiring user tokens",
+   "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+  ],
+  [
+   "GitHub changelog: Copilot usage metrics API adds user pull request activity",
+   "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+  ],
+  [
+   "I Let Agents Run Eight Repos for Five Months (Dan Holloran)",
+   "https://danholloran.me/posts/i-let-agents-run-eight-repos-for-five-months"
+  ],
+  [
+   "Anthropic packaged the software factory. Verification is the piece you need to build. (Arjun Iyer, The New Stack; vendor perspective)",
+   "https://thenewstack.io/claude-ship-verification-bottleneck/"
+  ],
+  [
+   "Show HN: imp, a workflow engine for coding agents (Hacker News)",
+   "https://news.ycombinator.com/item?id=50746912"
+  ],
+  [
+   "Show HN: CodeYam, a free software factory for the coding agent you use (Hacker News)",
+   "https://news.ycombinator.com/item?id=50748910"
+  ],
+  [
+   "Frontier Engineering Principles, Software Factories, and Agentic Habits at AWS re:Invent 2026 (Danny C., DEV)",
+   "https://dev.to/_danny_cat/frontier-engineering-principles-software-factories-and-agentic-habits-at-aws-reinvent-2026-2h2j"
+  ],
+  [
+   "Your AI Software Factory Is Only as Good as Its Contracts (Reza Arani, Medium)",
+   "https://medium.com/@reza.arani/your-ai-software-factory-is-only-as-good-as-its-contracts-49aa2e69870b"
+  ]
+ ],
+ "title": "Never Push Without Proof",
+ "description": "Dendro Logic's 3,800+ PRs merged without human approval (a dozen parallel builders, orchestrator-held merges, one fixer per broken main, prove-red), Darshan P Pawar's Greenlight unattended CI agent and its near misses (code-checked proof: failing tests pass, full suite passes, fails again with fix set aside, no protected files changed), Kiruban's one-VPS factory with two human gates where each step re-checks the last, Show HN Maity (2,300 PRs, 0 reverts), Darkø Tasevski on foundations over scripted workflows, Grok Build multiplayer cloud agents (vendor), GitHub coverage view, expiring user tokens and Copilot PR metrics, quick hits (Dan Holloran, The New Stack on Claude Ship, imp, CodeYam, AWS Frontier Engineering Principles, Reza Arani on contracts), and a practical idea: a proof-before-push gate for the Dependabot-fixer bot."
+}
