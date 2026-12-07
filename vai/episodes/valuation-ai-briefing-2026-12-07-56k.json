@@ -1,0 +1,102 @@
+{
+ "sources": [
+  [
+   "New in Valutico: an AI assistant that does more than assist (Valutico, Dec 3)",
+   "https://valutico.com/december-release-2026/"
+  ],
+  [
+   "Lashbrook v. Estate of Ila Grasak, Mich. Ct. App. order (Dec 2)",
+   "https://law.justia.com/cases/michigan/court-of-appeals-order/2026/376006-1.html"
+  ],
+  [
+   "Tracked Changes, Dec 4, 2026 (Beyond the Bar)",
+   "https://readbeyondthebar.com/changes/2026-12-04"
+  ],
+  [
+   "Tracked Changes, Dec 5, 2026 (Beyond the Bar)",
+   "https://readbeyondthebar.com/changes/2026-12-05"
+  ],
+  [
+   "Judicial Council to Consider Steps to Streamline Courthouse Construction... and AI Use (California Courts Newsroom, Dec 4)",
+   "https://newsroom.courts.ca.gov/news/judicial-council-consider-steps-streamline-courthouse-construction-safely-and-transparently"
+  ],
+  [
+   "Legal AI news, Dec 7, 2026 (AI Tools For Law)",
+   "https://aitoolsforlaw.ai/news/2026-12-07/"
+  ],
+  [
+   "When an expert's AI search is discoverable (West Highland Research)",
+   "https://westhighlandresearch.com/research/ai-prompts-in-expert-discovery/"
+  ],
+  [
+   "MRO launches AI case assessment service with expert sign-off (Legal Futures, Dec 4)",
+   "https://www.legalfutures.co.uk/associate-news/mro-launches-ai-case-assessment-service-with-expert-sign-off"
+  ],
+  [
+   "AIup by Stewart House",
+   "https://www.stewarthouse.co.uk/aiup"
+  ],
+  [
+   "Bill Ackman's Pershing Square Switches to Legora Pre-IPO (Artificial Lawyer, Dec 7)",
+   "https://www.artificiallawyer.com/2026/12/07/bill-ackmans-pershing-square-switches-to-legora-pre-ipo/"
+  ],
+  [
+   "Bill Ackman's hedge fund invests $20M in Legora (Tech.eu, Dec 7)",
+   "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/"
+  ],
+  [
+   "Legora Seeks $365k Inhouse Lawyer to Support IPO (Artificial Lawyer, Dec 7)",
+   "https://www.artificiallawyer.com/2026/12/07/legora-seeks-365k-inhouse-lawyer-to-support-ipo/"
+  ],
+  [
+   "Thomson 1.1 LLM, Simpson Does AI, Netdocuments + (Artificial Lawyer, Dec 4)",
+   "https://www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments/"
+  ],
+  [
+   "Insure Your Legal Agents with Redberry (Artificial Lawyer, Dec 7)",
+   "https://www.artificiallawyer.com/2026/12/07/insure-your-legal-agents-with-redberry/"
+  ],
+  [
+   "Seattle's F5 to buy AI agent security startup Zenity for $700M (GeekWire, Dec 4)",
+   "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/"
+  ],
+  [
+   "New GitHub Apps and OAuth apps require expiring user tokens (GitHub Changelog, Dec 4)",
+   "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+  ],
+  [
+   "Billing contact email verification is now available (GitHub Changelog, Dec 4)",
+   "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
+  ],
+  [
+   "MC1579701 Copilot Cowork: Create on-brand documents and decks with your Brand Kits (Dec 4)",
+   "https://mc.merill.net/message/MC1579701"
+  ],
+  [
+   "RM582104 Add Microsoft 365 Copilot to Teams workflows (Dec 4)",
+   "https://mc.merill.net/message/RM582104"
+  ],
+  [
+   "Grok for Builders gives accepted developers an Ultra subscription and early model access (RuntimeWire, Dec 4)",
+   "https://runtimewire.com/article/grok-for-builders-ultra-early-access-developers"
+  ],
+  [
+   "Grok Build changelog",
+   "https://grok.com/product/build/changelog"
+  ],
+  [
+   "\"I Know Better Than You\": Evaluating Silent Instruction Overrides (arXiv, Dec 2)",
+   "https://arxiv.org/abs/2612.03914v1"
+  ],
+  [
+   "Does Claude quietly rewrite one in three instructions? Fact-checking IntentBench (Tokenstrom)",
+   "https://tokenstrom.com/posts/does-claude-quietly-rewrite-one-in-three-instructions-fact-checking-in/"
+  ],
+  [
+   "OIG Advisory Opinion 26-22 (posted Dec 4)",
+   "https://oig.hhs.gov/compliance/advisory-opinions/26-22/"
+  ]
+ ],
+ "title": "Valuation AI Briefing – Mon 7 Dec 2026: Valutico's Eva, a Michigan AI referral, AI medical chronologies, Ackman picks Legora",
+ "description": "Valutico's Eva AI assistant and December release (peer weighting, synthetic multiples, LLC waterfall, MCP); Lashbrook v. Grasak grievance referral after ChatGPT reworked a brief; California Judicial Council AI task force; Stewart House AIup medical-record chronologies; Pershing Square switches Harvey to Legora; Simpson Thacher billable credit for AI building; Redberry agent insurance; F5 buys Zenity; GitHub expiring tokens, Copilot Cowork brand kits, Teams workflows, Grok for Builders; the silent instruction override study."
+}
