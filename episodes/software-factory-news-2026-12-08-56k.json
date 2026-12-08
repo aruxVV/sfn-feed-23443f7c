@@ -1,0 +1,50 @@
+{
+ "sources": [
+  [
+   "claudedvan, round two: caching made it three times cheaper, then the tests started biting (Thiago Lima, Lima's Cloud)",
+   "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/"
+  ],
+  [
+   "AI Software Factories Were a Mistake: We're Not There Yet (Tejas Kumar)",
+   "https://tej.as/blog/ai-software-factories-were-a-mistake"
+  ],
+  [
+   "What a software factory means for me in practice: 15 rules (Sebastian Sigl, X)",
+   "https://x.com/sesigl/status/2129564900884086795"
+  ],
+  [
+   "Coding Agents Aren't the Bottleneck. What They Run Is. (Carmine Paolino, Takt)",
+   "https://paolino.me/takt/"
+  ],
+  [
+   "What it took to keep the software factory running at CodeRabbit in November (Harjot Gill, X; vendor CEO)",
+   "https://x.com/harjotsgill/status/2129772666349314329"
+  ],
+  [
+   "Your software factory is a conversion funnel for AI agents (Amine Matmati)",
+   "https://matmati.dev/posts/software-factory-is-a-conversion-funnel/"
+  ],
+  [
+   "Ask HN: Are PRs still the right way to review AI written code? (Hacker News)",
+   "https://news.ycombinator.com/item?id=50780860"
+  ],
+  [
+   "CodeRabbit v2 review harness announcement (CodeRabbit, X; vendor)",
+   "https://x.com/coderabbitai/status/2130058477389431008"
+  ],
+  [
+   "Swarmia data on autonomous-agent PR share, as cited by Sarthak (X)",
+   "https://x.com/itssarthakg/status/2129829943135871004"
+  ],
+  [
+   "Pentagon orders software factories cut off from internet, per senior officials (Unbiased Headlines; unconfirmed)",
+   "https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior"
+  ],
+  [
+   "A software factory is a software engineer with modern AI models and lots of tokens (Dmitry Lyalin, X)",
+   "https://x.com/LyalinDotCom/status/2129991526545797381"
+  ]
+ ],
+ "title": "Done Means I Used It",
+ "description": "Thiago Lima's mergecrew round two (prompt caching cut cost per merged PR from $6.14 to $2.03, then the Coder turned out never to have run the tests; workflow-token merges that triggered nothing; a three-strike stop rule and 25-40% gate headroom), Tejas Kumar on why his AI software factory was a mistake (70 tickets in progress, 65 untouched for 10+ days; two-way doors; done means I used it), Sebastian Sigl's 15-rule solo factory (3 to 10 features a day, state machine with exit rules, review cap of 8 PRs, proof videos), Carmine Paolino's Takt (51% of 101 machine-hours went to failed runs), Harjot Gill's CodeRabbit November numbers (~30K PRs, ~$1M agents, ~$1M CI; vendor), Amine Matmati's factory-as-conversion-funnel and proof bundles, an Ask HN on whether PRs still fit agent code, quick hits (CodeRabbit v2 harness, vendor; unconfirmed report of Pentagon software factories cut off from the internet; Swarmia data cited on X), and a practical idea: a three-strike stop rule with threshold headroom for the Dependabot-fixer bot."
+}
