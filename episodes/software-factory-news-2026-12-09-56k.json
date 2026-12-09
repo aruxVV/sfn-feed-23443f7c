@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (Logan Martel, Shopify Engineering)",
+   "https://shopify.engineering/rust"
+  ],
+  [
+   "What's a \"software factory\" anyway? (Gergely Orosz, The Pragmatic Engineer)",
+   "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
+  ],
+  [
+   "Hitachi and SDC software factory history recap (Julien Laure, X)",
+   "https://x.com/JulienLaure/status/2130660103015584195"
+  ],
+  [
+   "The State of Agentic Engineering (Kieran Gill)",
+   "https://blog.kierangill.xyz/state-of-agentic-engineering"
+  ],
+  [
+   "The AI software factory is the next stage in the evolution of platforms (Sam Barlien, PlatformEngineering.org)",
+   "https://platformengineering.org/blog/ai-software-factory-next-stage-evolution-of-platforms"
+  ],
+  [
+   "Hermes Agent v1.0.0 release notes (Nous Research)",
+   "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+  ],
+  [
+   "Hermes Agent 1.0: what's new and what to lock down (Sweat-Digital)",
+   "https://www.sweat-digital.com/hermes-agent-1-0-olympus-release/"
+  ],
+  [
+   "James Ward: a factory that maintains my MCP SDK (X)",
+   "https://x.com/JamesWard/status/2129994263303688630"
+  ],
+  [
+   "Kun Chen: software factory crash course (X)",
+   "https://x.com/kunchenguid/status/2130221564482535474"
+  ],
+  [
+   "Harness Engineering for Coding Agents: 9 patterns (deepsense.ai)",
+   "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/"
+  ],
+  [
+   "Hacker News discussion of the deepsense.ai harness post",
+   "https://news.ycombinator.com/item?id=50805448"
+  ],
+  [
+   "GitHub: Dependabot alerts now pause on inactive repositories (Dec 8)",
+   "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+  ],
+  [
+   "GitHub: Dependabot self-hosted runners will require Docker 23+ (Dec 8)",
+   "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+  ],
+  [
+   "GitHub: Secret scanning for Actions workflow logs is GA (Dec 8)",
+   "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+  ],
+  [
+   "SuperPlane 1.1 announcement (vendor, X)",
+   "https://x.com/superplanehq/status/2130663380004581572"
+  ]
+ ],
+ "title": "Build the Loop First",
+ "description": "Shopify rewrote its Storefront Renderer in Rust in about ninety days with a closed-loop software factory: JSON specs, a known_failure backlog, separate fix and discovery lanes, a Usenet-style message board, and a yes/no code checker, ending in about 350 billion Black Friday requests with no incident. Also: Gergely Orosz on what a software factory is, with the Hitachi and SDC history and dark loops versus a dark factory; Kieran Gill's State of Agentic Engineering and risk-tolerance documents for review agents; PlatformEngineering.org's four autonomy levels and five prerequisites; Hermes Agent 1.0 blocking unattended merges; James Ward and Kun Chen on X; deepsense.ai's harness patterns; GitHub's Dependabot and secret scanning changes; and SuperPlane 1.1 (vendor). Practical idea: a discovery lane and fix lane for Andrew's bots plus a risk-tolerance doc for the code-review bot."
+}
