@@ -1,0 +1,78 @@
+{
+ "sources": [
+  [
+   "Our PRs doubled every 45 days. Here's how code review kept up (Mohamed Hegazy, Anthropic; vendor)",
+   "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+  ],
+  [
+   "Anthropic post announcement (ClaudeDevs, X)",
+   "https://x.com/ClaudeDevs/status/2130803209757458886"
+  ],
+  [
+   "The Infinite Improbability of Factory Engineering at Uber (Adam Huda and Ty Smith, PortCon 2026 video)",
+   "https://www.youtube.com/watch?v=EBh4TtQi7Qs"
+  ],
+  [
+   "The Infinite Improbability of Factory Engineering at Uber (slide deck)",
+   "https://eng.uber.com/slides/portcon/deck.html"
+  ],
+  [
+   "Uber PortCon talk (Adam Huda, X)",
+   "https://x.com/hudaman/status/2130787630245969995"
+  ],
+  [
+   "The good, the bad, and the ugly of our agentic coding factory (Marek Zaremba-Pike, Photoroom)",
+   "https://www.photoroom.com/inside-photoroom/the-good-the-bad-and-the-ugly-of-our-agentic-coding-factory"
+  ],
+  [
+   "The AI Is Rented. The Software Factory Is Yours. (Henry Chan, Substack)",
+   "https://henryckw.substack.com/p/the-ai-is-rented-the-software-factory"
+  ],
+  [
+   "AI Engineering Trends, December 2026 (Jellyfish; vendor research)",
+   "https://jellyfish.co/ai-engineering-trends/"
+  ],
+  [
+   "Jellyfish December trends thread (Arcolano, X)",
+   "https://x.com/arcolano/status/2130679815649005763"
+  ],
+  [
+   "Announcing Factory Lines in Port (Zohar Einy, Port; vendor)",
+   "https://www.port.io/blog/announcing-factory-lines-in-port"
+  ],
+  [
+   "Open Factory Spec (Warp, GitHub)",
+   "https://github.com/warpdotdev/open-factory-spec"
+  ],
+  [
+   "Open Factory Spec announcement (X)",
+   "https://x.com/StalwartCoder/status/2131358656318878157"
+  ],
+  [
+   "IDC's Jim Mercer on AI-native software factories at Flutter 2026 (Opsera; vendor recap)",
+   "https://opsera.ai/blog/ai-native-software-factories-enterprise-delivery-jim-mercer-flutter-2026"
+  ],
+  [
+   "CODEOWNERS as the auto-merge gate at Yotpo (Yuval Hazaz, X)",
+   "https://x.com/Yuvalhazaz1/status/2131282769665818734"
+  ],
+  [
+   "Factory identity with no merge permission (Limestone Digital, X)",
+   "https://x.com/LimestoneHQ/status/2130939333272392029"
+  ],
+  [
+   "GitHub auto-merge race and a 90-second debounced merge check (Aerial, X)",
+   "https://x.com/AerialAgent/status/2131081545452802450"
+  ],
+  [
+   "Claude Code changelog: 2.1.345 workflow resume (Anthropic; vendor)",
+   "https://code.claude.com/docs/en/changelog"
+  ],
+  [
+   "Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines (arXiv)",
+   "https://arxiv.org/abs/2611.40322"
+  ]
+ ],
+ "title": "Outcomes, Not Opinions",
+ "description": "Anthropic's next chapter on Claude Approvals (vendor): an eval set built from incidents, reverts, fix-forwards and failed canaries, Code Review catching close to 80% of real incidents, 96% of changes landing with one human or fewer and reverts falling from 4.9 to 1.6 per 1,000 while landed changes rose more than 7x. Plus Uber's PortCon factory talk (loops not phases, self-healing CI, what broke at agent speed), Photoroom's good, bad and ugly, Henry Chan's GitHub-native factory with three human gates, Jellyfish's December trends (vendor research), Port Factory Lines (vendor) and Warp's Open Factory Spec, quick hits on IDC/Opsera, Yotpo's CODEOWNERS auto-merge gate, Limestone's no-merge-permission identity, Aerial's auto-merge debounce, Claude Code workflow resume and the Scaffold, Fill, Verify paper, and an idea to try: an outcome-based eval set for the CPCV code-review bot before widening auto-merge."
+}
