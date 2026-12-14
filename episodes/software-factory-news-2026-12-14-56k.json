@@ -1,0 +1,62 @@
+{
+ "sources": [
+  [
+   "Ask HN: Why doesn't Anthropic ship a software factory? (Hacker News)",
+   "https://news.ycombinator.com/item?id=50859956"
+  ],
+  [
+   "Software factories should have a low output volume (Sean Goedecke)",
+   "https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/"
+  ],
+  [
+   "Factory is replacing Missions with Workstreams (StartupHub.ai recap of Luke Alvoeiro's AI Engineer talk; vendor)",
+   "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/factory-is-replacing-missions-with-workstreams"
+  ],
+  [
+   "Seven Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted (StepSecurity)",
+   "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
+  ],
+  [
+   "How to build a software factory that self-improves (Ben Holmes, Warp; vendor)",
+   "https://www.warp.dev/blog/build-self-improving-software-factory"
+  ],
+  [
+   "The Superpowers plugin is probably making your AI coding agent worse (Randal Olson)",
+   "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+  ],
+  [
+   "The political economy of multi-agent governance (Anthropic research)",
+   "https://www.anthropic.com/research/multi-agent-governance"
+  ],
+  [
+   "Agentic Engineering Weekly for December 5-13, 2026 (Jo Van Eyck)",
+   "https://agentic-engineering-weekly.jovaneyck.be/agentic-engineering-weekly-for-december-5-13-2026/"
+  ],
+  [
+   "My Agentic SDLC for 2027: 2,000 Safe PRs a Month per Engineer (Alexandre Rieux, DEV)",
+   "https://dev.to/alex3165/my-agentic-sdlc-for-2027-2000-safe-prs-a-month-per-engineer-2bi3"
+  ],
+  [
+   "GPT-6.3 Astra in GitHub Copilot (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+  ],
+  [
+   "GitHub Copilot lets AI write code instead of calling tools one by one (GCN)",
+   "https://gcn.com/github-copilot-lets-write-code-instead/23930/"
+  ],
+  [
+   "Engineering has an agent ownership problem (LeadDev)",
+   "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem"
+  ],
+  [
+   "How to Design a Merge Gate for Agent-Written Pull Requests (QA.tech; vendor)",
+   "https://qa.tech/blog/merge-gates-agent-pull-requests"
+  ],
+  [
+   "The agentic software factory: How it all fits together, part 5 (Adron, Composite Code)",
+   "https://compositecode.blog/2026/12/08/agentic-software-factory-how-it-fits-together/"
+  ]
+ ],
+ "title": "Earn Your Autonomy",
+ "description": "Workstreams that earn autonomy from review to auto-merge (Factory, vendor), Sean Goedecke on low-output factories, the HashiCorp CI bot compromise and what it means for bot identities, Warp's scorers and self-improvement agent (vendor), Randal Olson's 42-issue Superpowers test, Anthropic's multi-agent governance research, the Ask HN factory thread, Lauren Tan's trigger-plus-loop definition, Rieux's 2,000-PR blueprint, and quick hits on GPT-6.3 Astra, Copilot programmatic tool calling, LeadDev's agent ownership survey, QA.tech merge gates and Adron's part 5. Idea: a weekly factory-retro agent with a bot identity audit."
+}
