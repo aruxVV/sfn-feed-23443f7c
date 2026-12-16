@@ -1,0 +1,62 @@
+{
+ "sources": [
+  [
+   "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding (Google Cloud Blog; Joe Shirey, Amanda Fitch et al.)",
+   "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding"
+  ],
+  [
+   "AI rewrote legacy code and passed 4,339 tests — but the job wasn't done (The New Stack; Blitzy vendor claims)",
+   "https://thenewstack.io/ai-agents-rust-migration/"
+  ],
+  [
+   "Factory's mobile app has no human owner — a fleet of AI agents runs it instead (The New Stack; Factory vendor claims; TNS owner is a Factory investor)",
+   "https://thenewstack.io/factory-workstreams-coding-agents/"
+  ],
+  [
+   "Trigger Dependabot version updates with the REST API (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+  ],
+  [
+   "Agent Merge in the cloud adds review fixes and easier rollout (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+  ],
+  [
+   "Pull request artifacts are now in public preview (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+  ],
+  [
+   "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+  ],
+  [
+   "Weekly scheduled AI scans for repositories (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+  ],
+  [
+   "GitHub Copilot now supports computer use in cloud sessions (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+  ],
+  [
+   "Coding Agents in 2026: the year in review (Amplifying; compiles third-party data)",
+   "https://amplifying.ai/research/coding-agents-2026"
+  ],
+  [
+   "Ask HN: Are you using your co-workers vibecoded tools? (Hacker News)",
+   "https://news.ycombinator.com/item?id=50908326"
+  ],
+  [
+   "Junior engineers are shipping without learning (LeadDev; author is head of content at Aviator)",
+   "https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning"
+  ],
+  [
+   "AI Agents in CI/CD: How MCP Connects and Governs Pipelines (Harness; vendor)",
+   "https://www.harness.io/blog/how-ai-agents-interact-with-ci-cd-pipelines-through-mcp"
+  ],
+  [
+   "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering (arXiv)",
+   "https://arxiv.org/abs/2612.19018"
+  ]
+ ],
+ "title": "Answer Keys",
+ "description": "Google Cloud graded 1,300+ runs of a hands-off coding factory against hidden answer keys: self-written tests lie, same-family reviewers rubber-stamp, and identical swarms catch nothing. Plus Blitzy's 4,339-test Rust rewrite that still wasn't done, Factory's agent-owned mobile app, GitHub's Dependabot REST trigger GA, Agent Merge review fixes, PR artifacts and Copilot code review Max/Adaptive, Amplifying's 2026 year in review, unused vibecoded tools, junior engineers and cognitive debt, and a mutation-testing gate to try."
+}
