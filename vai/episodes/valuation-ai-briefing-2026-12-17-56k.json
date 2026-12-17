@@ -1,0 +1,74 @@
+{
+ "sources": [
+  [
+   "Solicitor News - Expert Witness Institute Issues Interim Advice on AI Disclosure in Expert Evidence",
+   "https://solicitornews.co.uk/expert-witness-institute-interim-advice-ai-disclosure-expert-evidence/"
+  ],
+  [
+   "Spencer West - AI and the court: the Law Society updates its practice note",
+   "https://www.spencer-west.com/news/ai-and-the-court-the-law-society-updates-its-practice-note/"
+  ],
+  [
+   "Redgrave LLP - Methodology, Not Notes: Connecticut Court Holds Expert's AI Prompts Discoverable (CLF v. Shell)",
+   "https://www.redgravellp.com/publication/methodology--not-notes--connecticut-court-holds-expert-s-ai-prompts-discoverable-under-rule-26"
+  ],
+  [
+   "Law.com - The Stain of Sanctions: A Judge's Warning on AI in Court Filings",
+   "https://www.law.com/newyorklawjournal/2026/12/16/the-stain-of-sanctions-a-judges-warning-on-ai-in-court-filings/"
+  ],
+  [
+   "Claims Journal / Bloomberg - UnitedHealth Defeats DOJ's $2.1 Billion Medicare Fraud Case",
+   "https://www.claimsjournal.com/news/national/2026/12/17/341860.htm"
+  ],
+  [
+   "Washington State Standard - Thousands in WA, other states denied procedures under Medicare's new AI reviews",
+   "https://washingtonstatestandard.com/2026/12/17/thousands-in-wa-other-states-denied-procedures-under-medicares-new-ai-reviews/"
+  ],
+  [
+   "KPMG - Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them",
+   "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html"
+  ],
+  [
+   "GitHub Changelog - GitHub CLI: Expiring tokens by default for new sign-ins",
+   "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+  ],
+  [
+   "GitHub Changelog - Weekly scheduled AI scans for repositories",
+   "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+  ],
+  [
+   "GitHub Changelog - GitHub Copilot now supports computer use in cloud sessions",
+   "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+  ],
+  [
+   "GitHub Changelog - MCP Apps in the GitHub Copilot app",
+   "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+  ],
+  [
+   "LawSites - MinuteBox launches MinuteBox MCP",
+   "https://www.lawnext.com/2026/12/minutebox-launches-minutebox-mcp-bringing-corporate-records-into-the-ai-tools-legal-teams-already-use.html"
+  ],
+  [
+   "GlobeNewswire - Sixthfin AI Accounting Anomaly Review",
+   "https://www.globenewswire.com/news-release/2026/12/16/3422591/0/en/sixthfin-ai-accounting-anomaly-review-software-keeps-investigation-of-unusual-journal-entries-with-us-and-global-finance-teams-across-complete-data-populations-and-38-erp-systems-i.html"
+  ],
+  [
+   "SiliconANGLE - Databricks raises $4B following latest revenue growth milestone",
+   "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
+  ],
+  [
+   "i10X - Databricks raises $4B at $236B valuation as revenue multiple climbs",
+   "https://i10x.ai/news/databricks-4-billion-236-billion-valuation-revenue-multiple-unity-ontology"
+  ],
+  [
+   "Law.com - Australian 'AI Law Firm' Bonsai Raises $2M in Seed Round",
+   "https://www.law.com/legaltechnews/2026/12/16/australian-ai-law-firm-bonsai-raises-2m-in-seed-round/"
+  ],
+  [
+   "TechCrunch - State AGs say they don't need new laws to rein in frontier AI",
+   "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+  ]
+ ],
+ "title": "Valuation AI Briefing - Thu 17 Dec 2026",
+ "description": "Expert Witness Institute interim AI disclosure advice and CLF v. Shell prompts due Dec 18; UnitedHealth wins dismissal of DOJ's $2.1B Medicare Advantage coding case; WISeR AI prior-auth denials top 45,000; KPMG on AI agent controls; GitHub CLI expiring tokens, weekly AI scans, cloud computer use and MCP Apps; MinuteBox MCP; Sixthfin; Databricks $4B at $236B and Unity Ontology; Bonsai seed; state AGs sue frontier AI labs."
+}
