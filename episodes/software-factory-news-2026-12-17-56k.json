@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "Merged is not done: Why Emporia is retiring line-by-line code review (Andrew Blum, Emporia Research)",
+   "https://www.emporiaresearch.com/blog/merged-is-not-done"
+  ],
+  [
+   "Auto-merge step with a separate risk-assessing agent (Ben Holmes, Warp, X; vendor)",
+   "https://x.com/BHolmesDev/status/2132853493459484988"
+  ],
+  [
+   "Eval every part of the agent pipeline (Ben Holmes, Warp, X; vendor)",
+   "https://x.com/BHolmesDev/status/2132885209217470571"
+  ],
+  [
+   "Zach Lloyd on which guardrails survive model improvement (AI in the AM, X; Warp vendor guest)",
+   "https://x.com/AI_in_the_AM/status/2133323323287175400"
+  ],
+  [
+   "Human vs agent documentation: why in-repo docs rot at factory speed (Jamie Duncan)",
+   "https://jduncan.io/blog/2026-12-16-human-vs-agent-documentation/"
+  ],
+  [
+   "A Layer Cake Approach to Securing Agent Capabilities (Paul Hemberger, HubSpot Engineering)",
+   "https://hubspot.engineering/blog/a-layer-cake-approach-to-securing-agent-capabilities/"
+  ],
+  [
+   "Compromised Redis CI/CD environment puts Redis Stack users at risk (Oliver Smith, Aikido; security vendor)",
+   "https://www.aikido.dev/blog/redis-github-accounts-compromised"
+  ],
+  [
+   "ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks (SafeDep; security vendor)",
+   "https://safedep.io/blog/artex-in-the-wild"
+  ],
+  [
+   "What AI coding agents leave behind in 20,000 popular GitHub repos (offleash)",
+   "https://offleash-sec.github.io/offleash/"
+  ],
+  [
+   "Using Gremlins with coding agents (Gremlins, open source)",
+   "https://gremlins.dev/0.9/usage/agents/"
+  ],
+  [
+   "GPT-6.3 Astra vs Claude Opus 5.5: A Code Review Benchmark (Kodus; vendor)",
+   "https://kodus.io/en/gpt-astra-vs-claude/"
+  ],
+  [
+   "DeepSeek vs. Claude: Code Review Benchmark (Kodus; vendor)",
+   "https://kodus.io/en/deepseek-vs-claude/"
+  ],
+  [
+   "Assign code scanning alerts to agentic autofix via REST API (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+  ],
+  [
+   "GitHub CLI: Expiring tokens by default for new sign-ins (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+  ],
+  [
+   "Team Hub on GitHub Projects for humans and agents (Paul Spencer, X)",
+   "https://x.com/pagameba/status/2133264401046085901"
+  ]
+ ],
+ "title": "Merged Is Not Done",
+ "description": "Emporia Research retires line-by-line code review in favour of stated intent, risk tiers and a check-by date that proves each change worked; Warp tests a separate risk-assessing agent for auto-merge and tracks reverts; why stale instruction files override live code 90% of the time and the one sentence that fixes it; HubSpot's eight-layer model for agent security; the Redis CI/CD compromise and an AI pentest agent stealing GitHub Actions secrets in ten minutes; a census of agent configs in 20,000 repos; mutation testing built for agents; a code review model benchmark with real costs; and new GitHub autofix and CLI token changes."
+}
