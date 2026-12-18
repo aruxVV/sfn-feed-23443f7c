@@ -1,0 +1,46 @@
+{
+ "sources": [
+  [
+   "Coding Agents Are a Software Factory Problem (Dewan Ahmed)",
+   "https://www.dewanahmed.com/coding-agents-software-factory/"
+  ],
+  [
+   "The State of AI Coding: 1.55M code changes across 6,700+ developers (QA Wolf; vendor data report)",
+   "https://www.qawolf.com/state-of-ai-coding"
+  ],
+  [
+   "The path to an AI-native SDLC: where and how to start (Anthropic; vendor)",
+   "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  ],
+  [
+   "The State of Software Factories: December 2026 (Vinci Rufus)",
+   "https://www.vincirufus.com/en/posts/state-of-software-factories/"
+  ],
+  [
+   "Engineering for Autonomous Shipping (Harjot Gill, CodeRabbit; vendor)",
+   "https://www.coderabbit.ai/blog/engineering-for-autonomous-shipping"
+  ],
+  [
+   "Package management for factory components (Warp; vendor)",
+   "https://www.warp.dev/blog/package-management-for-factory-components"
+  ],
+  [
+   "List GitHub Code Quality findings with the GitHub MCP server (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+  ],
+  [
+   "Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+  ],
+  [
+   "AI Scan adds alerts for weak and classical cryptography (GitHub Changelog; vendor)",
+   "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+  ],
+  [
+   "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle (Craig Risi, InfoQ)",
+   "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/"
+  ]
+ ],
+ "title": "The Factory Around the Agent",
+ "description": "Why the model is rarely the bottleneck anymore: Dewan Ahmed's four deterministic factory CLIs, QA Wolf's 1.55M-commit AI coding dataset (with a cloud-agent upset), Anthropic's Crawl/Walk/Run AI-native SDLC playbook, Vinci Rufus and the Harvard 655-firm review-bottleneck study, CodeRabbit on product vs. factory engineering and continuous stewardship, Warp's versioned Factory Components, plus GitHub Changelog and GitLab governance updates."
+}
