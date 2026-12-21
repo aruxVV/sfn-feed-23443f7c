@@ -1,0 +1,50 @@
+{
+ "sources": [
+  [
+   "Michigan Lawyers Weekly - Your expert used AI. Now what?",
+   "https://milawyersweekly.com/news/2026/12/21/your-expert-used-ai-now-what/"
+  ],
+  [
+   "Chuck Gallagher - When AI Picks the Evidence, Courts Want Your Prompts",
+   "https://www.chuckgallagher.com/2026/12/18/when-ai-picks-the-evidence-courts-want-your-prompts/"
+  ],
+  [
+   "PR Newswire - Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
+   "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html"
+  ],
+  [
+   "Accounting Today - Companies launch Coalition for Machine Trust, led by former PCAOB member",
+   "https://www.accountingtoday.com/news/companies-launch-coalition-for-machine-trust-led-by-former-pcaob-member"
+  ],
+  [
+   "City A.M. / Business Wire - First Rate Announces Investment and Strategic Partnership with governr",
+   "https://www.cityam.com/first-rate-announces-investment-and-strategic-partnership-with-governr-to-bring-continuous-ai-risk-assurance-to-wealth-managers-and-banks/"
+  ],
+  [
+   "Hooper Lundy & Bookman - HLB's Digital Health Blog (Dec 18, 2026)",
+   "https://hooperlundy.com/hlbs-digital-health-blog-dec-18-2026/"
+  ],
+  [
+   "Manatt, Phelps & Phillips - From Pilot to Practice: Health AI Policy Grows Up in 2026",
+   "https://www.manatt.com/insights/newsletters/health-highlights/from-pilot-to-practice-health-ai-policy-grows-up-in-2026"
+  ],
+  [
+   "Computerworld - Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections",
+   "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html"
+  ],
+  [
+   "Accounting Today - Tech news: Coupa adds AI agents for back office",
+   "https://www.accountingtoday.com/news/tech-news-coupa-adds-ai-agents-for-back-office"
+  ],
+  [
+   "GitHub Changelog - GitHub Apps now trust Actions workflows as credentials",
+   "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+  ],
+  [
+   "GitHub Changelog - Gemini Helium in GitHub Copilot",
+   "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+  ]
+ ],
+ "title": "Valuation AI Briefing - Mon 21 Dec 2026: Post-Dec 18 Expert Prompt Discovery, Machine Trust Coalition, CMS SaMS & Dec 23 Defender Alert",
+ "description": "Michigan Lawyers Weekly and Chuck Gallagher on the federal split over expert AI prompt discovery after the Dec 18 CLF v. Shell deadline, Christina Ho's Coalition for Machine Trust, First Rate Ventures backing governr, Hooper Lundy on the 120th Congress AI agenda, Manatt's 2026 health-AI policy tally and CMS SaMS starting Jan 1, Microsoft's urgent Dec 23 Copilot Studio Defender blocking-rule deadline, Coupa's back-office AI agents, and GitHub Apps OIDC federation plus Gemini Helium GA."
+}
