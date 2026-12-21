@@ -1,0 +1,46 @@
+{
+ "sources": [
+  [
+   "Kiro Crew Keeps a Software Factory Stable at 1,000 PRs a Week (Matt Saunders, InfoQ)",
+   "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/"
+  ],
+  [
+   "Staying in the Loop: Measuring Human Oversight of Codex Agents (OpenAI)",
+   "https://openai.com/index/human-oversight-of-ai-research/"
+  ],
+  [
+   "$35,000+ GitHub Actions billing nightmare from coding agents (Jim Sproch on X)",
+   "https://x.com/JimSproch/status/2133599570441740781"
+  ],
+  [
+   "Resolution update: GitHub billing adjustment waiver (Jim Sproch on X)",
+   "https://x.com/JimSproch/status/2134055743909482797"
+  ],
+  [
+   "GitHub Apps now trust Actions workflows as credentials (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+  ],
+  [
+   "New webhook event for SARIF processing completion (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+  ],
+  [
+   "How I run ten Claude Code agents on a 1M-line .NET codebase (Reddit r/ClaudeAI)",
+   "https://www.reddit.com/r/ClaudeAI/comments/1ynfexv/how_i_run_ten_claude_code_agents_on_a_1mline_net/"
+  ],
+  [
+   "Claude Code auto mode changes: February 16 deadline (Anthropic changelog)",
+   "https://claude.com/changelog/auto-mode-changes-february-16"
+  ],
+  [
+   "gh-aw Agent of the Day: silent-empty artifacts-summary run (GitHub gh-aw blog)",
+   "https://github.github.com/gh-aw/blog/2026-12-18-agent-of-the-day/"
+  ],
+  [
+   "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle (InfoQ)",
+   "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/"
+  ]
+ ],
+ "title": "Silent Decisions and Runaway Bills",
+ "description": "Kiro Crew's five stages of controls for 1,000 merged PRs a week, OpenAI's study of Codex's silent decisions and researchers' misplaced confidence, a DeepMind engineer's $35K+ GitHub Actions bill from coding agents, GitHub's new OIDC workload federation and SARIF completion webhook, and one developer's seven pillars for running 10 Claude Code agents on a ~1M-line .NET codebase."
+}
