@@ -1,0 +1,54 @@
+{
+ "sources": [
+  [
+   "Tomas Vykruta: 2,508 Agent-Merged PRs in 8 Weeks — What Exploded & the 5-Step Replacement SDLC (X)",
+   "https://x.com/tvykruta/status/2135051134892912721"
+  ],
+  [
+   "METR: Independent Assessment of Anthropic's Agent Control & Monitoring Systems",
+   "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  ],
+  [
+   "Pluto Security: Zero-Click RCE (CVE-2026-70094) in Cursor and Major VS Code-Forked AI IDEs",
+   "https://pluto.security/blog/ai-ides-zero-click-rce/"
+  ],
+  [
+   "Simon Willison: Claude Sonnet 5.6 and Opus 5.6",
+   "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  ],
+  [
+   "Comentr: XSS Security Audit Requiring Claude \"Defense Access\" (Ian)",
+   "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+  ],
+  [
+   "Tell HN: \"Claude Is Stopping My Everything\" (Hacker News)",
+   "https://news.ycombinator.com/item?id=51019938"
+  ],
+  [
+   "Ask HN: Where did you move to from Claude Code? (Hacker News)",
+   "https://news.ycombinator.com/item?id=51002896"
+  ],
+  [
+   "Warp Open Factory Spec Adds extends for Shared, Versioned Agent Pipelines (AlphaSignal)",
+   "https://alphasignal.ai/news/warp-brings-package-management-to-multi-agent-coding-pipelines"
+  ],
+  [
+   "GitHub Agentic Workflows: aw-failure-investigator Bounded Self-Triage (GitHub Blog)",
+   "https://github.github.com/gh-aw/blog/2026-12-22-agent-of-the-day/"
+  ],
+  [
+   "Rajat Gupta: 59 CI/CD Optimizations for Agent-Native Repos (X)",
+   "https://x.com/0xRajat/status/2135684988943376757"
+  ],
+  [
+   "Highlights from Git 2.98 (GitHub Blog)",
+   "https://github.blog/open-source/git/highlights-from-git-2-98/"
+  ],
+  [
+   "GitHub Public Monitoring Adds Alerts for Generic Patterns (GitHub Changelog)",
+   "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
+  ]
+ ],
+ "title": "When the Factory Outruns CI",
+ "description": "2,508 agent PRs breaking CI, METR's red-team of Anthropic's agent monitors, zero-click RCE in VS Code-forked AI IDEs, Claude 5.6 guardrail outages, Warp's Open Factory Spec extends, and GitHub's aw-failure-investigator."
+}
