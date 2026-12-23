@@ -1,0 +1,46 @@
+{
+ "sources": [
+  [
+   "E-Discovery LLC - In re: MKZ Distribution LLC: Expert AI Methodology Prompts vs. Protected Drafts",
+   "https://www.ediscoveryllc.com/whether-and-to-what-extent-an-experts-prompts-to-an-ai-tool-are-discoverable-is-unsettled/"
+  ],
+  [
+   "Bloomberg Law - AI Errors by Opposing Counsel Test Lawyers' Duty to Speak Up",
+   "https://news.bloomberglaw.com/litigation/ai-errors-by-opposing-counsel-test-lawyers-duty-to-speak-up"
+  ],
+  [
+   "Courthouse News Service - White House Super Intelligence Task Force Memo on Enforcing Existing Laws",
+   "https://www.courthousenews.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+  ],
+  [
+   "OpenAI - The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "https://openai.com/index/chatgpt-financial-services-updates/"
+  ],
+  [
+   "Harvey - Harvey Collaborates with S&P Global to Bring Trusted Data into Harvey",
+   "https://www.harvey.ai/blog/harvey-integrates-sandp-global-to-bring-trusted-data-into-harvey"
+  ],
+  [
+   "EIN Presswire - Patient Protect Publishes 28 Core Questions for Vetting AI and Health IT Vendors",
+   "https://www.einpresswire.com/article/964113181/patient-protect-publishes-28-core-questions-for-vetting-ai-and-health-it-vendors"
+  ],
+  [
+   "Canadian Healthcare Technology - Canada Health Infoway Releases Report on AI Governance",
+   "https://www.canhealth.com/2026/12/22/infoway-releases-report-on-ai-governance/"
+  ],
+  [
+   "FinTech Global - Go.AI and Microsoft Team Up on Private AI for Finance",
+   "https://fintech.global/2026/12/22/go-ai-and-microsoft-team-up-on-private-ai-for-finance/"
+  ],
+  [
+   "Visual Studio Magazine - VS Code Gets New Claude Models with Major Gains in Computer Use",
+   "https://visualstudiomagazine.com/articles/2026/12/22/vs-code-gets-new-claude-models-with-major-gains-in-computer-use.aspx"
+  ],
+  [
+   "GitHub Changelog - GPT-Ada Is Now in Private Preview for GitHub Copilot",
+   "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+  ]
+ ],
+ "title": "Valuation AI Briefing - Wed 23 Dec 2026",
+ "description": "In re: MKZ Distribution LLC (Methodology Prompts vs. protected drafts for financial experts), Bloomberg Law on judges pressing opposing counsel to catch AI errors, White House Super Intelligence Task Force 19-page memo on enforcing existing DOJ/FTC/IRS laws, OpenAI ChatGPT for Financial Services (GPT-6.3 Astra, Company Screeners, LSEG & Grata), Harvey + S&P Global Capital IQ via MCP Deterministic Retrieval, Patient Protect's 28 HIPAA AI vendor questions, Canada Health Infoway governance report, Go.AI + Microsoft private Azure AI, and GitHub Copilot Claude 5.6 GA / GPT-Ada preview."
+}
