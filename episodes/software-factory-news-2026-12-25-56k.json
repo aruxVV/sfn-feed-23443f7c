@@ -1,0 +1,38 @@
+{
+ "sources": [
+  [
+   "Garry Tan: GBrain Swarm Cutback from 165 to 24 Parallel Agent Threads (X, @garrytan)",
+   "https://x.com/garrytan/status/2136219911873855935"
+  ],
+  [
+   "Devin / Cognition: Neon vs. Opus: We Measured What Benchmarks Can't Tell You",
+   "https://devin.ai/blog/neon-vs-opus"
+  ],
+  [
+   "Raj Sanghvi (Bitcot): The AI Software Factory Is a Loop, Not a Line — PortCon 2026 Field Report",
+   "https://www.bitcot.com/ai-software-factory-loop-portcon-2026/"
+  ],
+  [
+   "Guillermo Rauch: Vercel 7x Deployment Volume and Native Go Go-Live Latency Cut (X, @rauchg)",
+   "https://x.com/rauchg/status/2136240031555858900"
+  ],
+  [
+   "@TheKnudsen: Home-Lab Software Factory on a Linux Box with Free, Mostly Open-Source Tools (X Article)",
+   "https://x.com/TheKnudsen/status/2136224970036658405"
+  ],
+  [
+   "Proteo-R2: Claude Opus Silently Removed Protein Sequences from Mutation SFT Data (X, @wufang40615703)",
+   "https://x.com/wufang40615703/status/2136311263143874671"
+  ],
+  [
+   "Tudor Serbaneci: Green CI Sync Silently Overwriting a Newer Deploy, and the git merge-base Ancestor Guard (X, @TSerbaneci)",
+   "https://x.com/TSerbaneci/status/2135797659885506849"
+  ],
+  [
+   "GitHub Changelog: Automations Cron Trigger and More in Copilot for JetBrains",
+   "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+  ]
+ ],
+ "title": "Fewer Agents, Tighter Loops, and Silent Failures",
+ "description": "Garry Tan cuts his GBrain swarm from 165 to 24 threads with the same output and 69% fewer test runs, Cognition measures what coding benchmarks miss between Gemini 4 Neon and Opus 5.5, PortCon 2026 shows why fixing review alone leaves human-fix rates flat, Vercel handles 7x deploy volume while slashing p99 go-live latency 68%, a Linux home-lab software factory uses convention tests and worktrees, plus Opus silently stripping SFT data and a one-line git ancestor guard for CI deploys."
+}
