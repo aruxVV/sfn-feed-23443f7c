@@ -1,0 +1,62 @@
+{
+ "sources": [
+  [
+   "Frontier Builder: Field Test #009 — The Agent Says the Tests Passed. How Often Is That True?",
+   "https://frontierbuilder.ai/field-tests/009-tests-passed/"
+  ],
+  [
+   "@robortdog: Frontier Builder Field Test #009 (X)",
+   "https://x.com/robortdog/status/2137185085531230574"
+  ],
+  [
+   "Prakalp Choubey: Green CI is no longer enough for AI-written code (X, @ChoubeyPrakalp)",
+   "https://x.com/ChoubeyPrakalp/status/2137190966130004127"
+  ],
+  [
+   "Kun Chen: Agent Fleet Survives a Blackout (X, @kunchenguid)",
+   "https://x.com/kunchenguid/status/2137041182400413996"
+  ],
+  [
+   "obryant.dev: My little software factory",
+   "https://obryant.dev/p/little-software-factory/"
+  ],
+  [
+   "Hacker News discussion: My little software factory",
+   "https://news.ycombinator.com/item?id=51080911"
+  ],
+  [
+   "ytimesy: Bash is the only tool a coding agent needs",
+   "https://ytimesy.com/blog/bash-only"
+  ],
+  [
+   "Hacker News discussion: Bash is the only tool a coding agent needs",
+   "https://news.ycombinator.com/item?id=51055600"
+  ],
+  [
+   "Surge AI (vendor): Amazon's Ergo Beat Opus on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27",
+   "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks"
+  ],
+  [
+   "Hacker News discussion: Surge AI on Amazon Ergo",
+   "https://news.ycombinator.com/item?id=51063915"
+  ],
+  [
+   "Ask HN: What is with the whole stop reading code posts?",
+   "https://news.ycombinator.com/item?id=51063238"
+  ],
+  [
+   "@_duyet: AnyRouter stops using CI and PRs (X)",
+   "https://x.com/_duyet/status/2137171658607874428"
+  ],
+  [
+   "GitHub Changelog: Secret scanning adds Anthropic and Baseten detectors",
+   "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+  ],
+  [
+   "@mathew_fuller: T3 Code Wrapped stats (X)",
+   "https://x.com/mathew_fuller/status/2137529512976101417"
+  ]
+ ],
+ "title": "Honest Agents, Locked Gates",
+ "description": "Honest agent test reports, verification gates agents can't change, a fleet that survived a blackout, and a personal home-server software factory."
+}
