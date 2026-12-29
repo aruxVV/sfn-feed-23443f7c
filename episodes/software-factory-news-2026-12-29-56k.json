@@ -1,0 +1,66 @@
+{
+ "sources": [
+  [
+   "AWS Cloud Operations Blog (vendor): Building a self-fixing pull request loop with AWS Ops Agent and Kiro Crew",
+   "https://aws.amazon.com/blogs/mt/building-a-self-fixing-pull-request-loop-with-aws-ops-agent-and-kiro-crew/"
+  ],
+  [
+   "Kevin Zhao: Secure autonomous multi-agent coding pipeline (X, @kevin_hf_zhao)",
+   "https://x.com/kevin_hf_zhao/status/2137610631197131261"
+  ],
+  [
+   "Kevin Zhao: Building a Secure, Autonomous Multi-Agent Coding System",
+   "https://nexusdigest.ai/learn/building-secure-autonomous-multi-agent-coding-system"
+  ],
+  [
+   "Antistatique: A software factory with Claude Code: lessons learned",
+   "https://antistatique.net/en/blog/software-factory-claude-code-lessons-learned"
+  ],
+  [
+   "Coder (vendor): Building autonomous agent workflows you can trust",
+   "https://coder.com/blog/building-autonomous-agent-workflows-you-can-trust"
+  ],
+  [
+   "Matt Berman: Runaway CI bills and a CI waste audit prompt (X, @TheMattBerman)",
+   "https://x.com/TheMattBerman/status/2137657729993117726"
+  ],
+  [
+   "StarSling (vendor): CI Optimization in 2026: 189 GitHub Actions Techniques",
+   "https://starsling.dev/blog/ci-optimizations-2026"
+  ],
+  [
+   "Yonas Beshawred: Announcing StarSling's CI optimizations (X, @yonasbe)",
+   "https://x.com/yonasbe/status/2137575999441158380"
+  ],
+  [
+   "@convika_ai: Measurements from 47,852 GitHub Actions jobs (X)",
+   "https://x.com/convika_ai/status/2137833805948092532"
+  ],
+  [
+   "Microsoft Research: Self-Managing Agent Teams Achieve Collective Intelligence (Hugging Face Papers)",
+   "https://huggingface.co/papers/2612.34628"
+  ],
+  [
+   "Crypto Briefing: Microsoft tests suggest AI coding agents work better without a boss",
+   "https://cryptobriefing.com/microsoft-smat-ai-coding-agents-without-boss/"
+  ],
+  [
+   "@yeemio: A real multi-agent setup looks boring on screen (X)",
+   "https://x.com/yeemio/status/2137841545168781532"
+  ],
+  [
+   "@tom_pijanowski: My OpenSpec software factory board turns one (X)",
+   "https://x.com/tom_pijanowski/status/2137893073082331568"
+  ],
+  [
+   "@avithaldas: 2027 theme: a robust org harness over software factory (X)",
+   "https://x.com/avithaldas/status/2137906113362198548"
+  ],
+  [
+   "@im_in_a_vat: Scaling from about 8 to 30-40 parallel agents on 64 GB (X)",
+   "https://x.com/im_in_a_vat/status/2137789712089698444"
+  ]
+ ],
+ "title": "Self-Fixing Loops, Leaner CI",
+ "description": "AWS's self-fixing pull request loop, hard security boundaries for autonomous agents, lessons from Antistatique and Coder, cutting CI waste, and Microsoft Research's self-managing agent teams."
+}
