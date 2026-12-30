@@ -1,0 +1,74 @@
+{
+ "sources": [
+  [
+   "@Laihu_Andrade: Lessons from running 30–50 coding agents on a commercial desktop product (X)",
+   "https://x.com/Laihu_Andrade/status/2138166152568176792"
+  ],
+  [
+   "Reliable Agent Dispatch: Composing a production AI factory from open-source blocks",
+   "https://github.com/LaiHu2002/reliable-agent-dispatch/blob/HEAD/docs/en/composable-open-source-factory.md"
+  ],
+  [
+   "Sarvar Nadaf: My AI agent said it cleared two queues. It never made the call.",
+   "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg"
+  ],
+  [
+   "arXiv: AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+   "https://arxiv.org/abs/2612.45715"
+  ],
+  [
+   "Kirk Marple: GitHub rate limits blocked a finished agent release (X)",
+   "https://x.com/KirkMarple/status/2138024018687238634"
+  ],
+  [
+   "Zach Schmid: Cutting 17,720 lines of agent instructions (X)",
+   "https://x.com/ZachSchmid/status/2138055071401164927"
+  ],
+  [
+   "Josh Wren: Rotisserie software factory after 1,835 merged PRs (X)",
+   "https://x.com/JoshWren/status/2138268469833715798"
+  ],
+  [
+   "Josh Wren: Rotisserie GitHub repository",
+   "https://github.com/JoshCLWren/rotisserie"
+  ],
+  [
+   "Shubham: My agent team costs 3.3x one chat. Here is what it bought.",
+   "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4"
+  ],
+  [
+   "Hacker News: Ask HN: Why Build a Software Factory?",
+   "https://news.ycombinator.com/item?id=51103021"
+  ],
+  [
+   "arXiv: Tell Only What You Know: How coding-agent harnesses report interrupted tool calls",
+   "https://arxiv.org/abs/2612.46686"
+  ],
+  [
+   "Lauren Tan: Managing a new project with Grok Build Projects (X)",
+   "https://x.com/poteto/status/2137749795133354178"
+  ],
+  [
+   "Lauren Tan: Three elemental skills for autonomous agents (X)",
+   "https://x.com/poteto/status/2137630422595231887"
+  ],
+  [
+   "Ryan Prestel: Approved builds stalled in an AI factory (X)",
+   "https://x.com/RyanPrestel/status/2138281010219336176"
+  ],
+  [
+   "Reddit (author selling a guide): My squad of AI agents shipped 1,105 pull requests in 3 months",
+   "https://www.reddit.com/r/aiagents/comments/1yunn7o/my_squad_of_ai_agents_shipped_1105_pull_requests/"
+  ],
+  [
+   "@waldekm: Rerun evals before switching coding agents to a newer model (X)",
+   "https://x.com/waldekm/status/2138268890949914690"
+  ],
+  [
+   "GitHub Changelog",
+   "https://github.blog/changelog/"
+  ]
+ ],
+ "title": "Hard Evidence, Fewer Bottlenecks",
+ "description": "APlus's 30–50 agent factory, independent audits of agent claims, evidence-based merging, Josh Wren's Rotisserie, GitHub rate limits for agent fleets, cutting agent instructions, and the cost of agent teams."
+}
