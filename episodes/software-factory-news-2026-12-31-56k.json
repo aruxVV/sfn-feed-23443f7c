@@ -1,0 +1,62 @@
+{
+ "sources": [
+  [
+   "@patric_kraymond: Why more agents didn't give me more finished work (X)",
+   "https://x.com/patric_kraymond/status/2138469037378277851"
+  ],
+  [
+   "DEV Community (@pietrzakadrian): The agent's report was true. The merge undid three pull requests.",
+   "https://dev.to/pietrzakadrian/the-agents-report-was-true-the-merge-undid-three-pull-requests-41jl"
+  ],
+  [
+   "Selli (DEV Community): My coding agent resolves its own review threads. I audited 3,692 of them",
+   "https://dev.to/dot_phil/my-coding-agent-resolves-its-own-review-threads-i-audited-3692-of-them-35mk"
+  ],
+  [
+   "@adeilsonrbrito: Microsoft experiment on coding agents and unnecessary review comments (X)",
+   "https://x.com/adeilsonrbrito/status/2138391679149256730"
+  ],
+  [
+   "Treating a repo like a room: how I let three AI coding agents share 13 projects (DEV Community)",
+   "https://dev.to/rudraattripandey/treating-a-repo-like-a-room-how-i-let-three-ai-coding-agents-share-13-projects-225b"
+  ],
+  [
+   "Shivam Vaghani, Ameyam Infotech (vendor): Our coding agent keeps what passed a test",
+   "https://dev.to/shivam9090/our-coding-agent-keeps-what-passed-a-test-78-of-90-right-against-17-with-document-search-459j"
+  ],
+  [
+   "@faridmovsumov: A Shopify apps team's agents merged 119 PRs (X)",
+   "https://x.com/faridmovsumov/status/2138377583750484037"
+  ],
+  [
+   "Gregale (vendor): A coding agent ships a feature, and we undo it",
+   "https://dev.to/hpoyrazk/a-coding-agent-ships-a-feature-and-we-undo-it-3ebf"
+  ],
+  [
+   "@SMadsen111: 18 days and 1,595 AI coding jobs on two $20 subscriptions (X)",
+   "https://x.com/SMadsen111/status/2138556364100133033"
+  ],
+  [
+   "@Wiktor_G: Stale agent memory and a deployment marked done (X)",
+   "https://x.com/Wiktor_G/status/2138573553297445022"
+  ],
+  [
+   "@marcellozamp: My agent ran --help. The script read 949,084 tokens. (X)",
+   "https://x.com/marcellozamp/status/2138618045014696137"
+  ],
+  [
+   "@deepumohanp: 1,246 merged pull requests in December (X)",
+   "https://x.com/deepumohanp/status/2138582080132944355"
+  ],
+  [
+   "@hharans7889: Retry interrupted CI runs once before asking AI (X)",
+   "https://x.com/hharans7889/status/2138633142592315740"
+  ],
+  [
+   "@yotamleo: CI cleanup by coding agents (X)",
+   "https://x.com/yotamleo/status/2138537827604348956"
+  ]
+ ],
+ "title": "Measure the Whole Factory",
+ "description": "Oliver and Sophie cover December 30–31 reports on AI software factories: why running fewer coding agents produced more finished work, an accurate agent report whose merge undid three pull requests, an audit of agents closing their own review threads, and ways to share and verify agent memory. They also discuss a small team using specialised agents for dependency and support fixes, safe deployment and rollback, and a practical merge check for Andrew's CPCV repository."
+}
