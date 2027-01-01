@@ -1,0 +1,54 @@
+{
+ "sources": [
+  [
+   "Dmitry Rechkin (DEV Community): 1,386 pull requests in a month: how our software factory works",
+   "https://dev.to/dmitryrechkin/1386-pull-requests-in-a-month-how-our-software-factory-works-2306"
+  ],
+  [
+   "InfoQ: Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+   "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/"
+  ],
+  [
+   "Susannah McCloskey, Atomic Object: We Stopped Doing Human Code Reviews. Here’s What We Learned",
+   "https://spin.atomicobject.com/replacing-human-code-review/"
+  ],
+  [
+   "Greg Bond (DEV Community): I asked my agents one question and got three new rules",
+   "https://dev.to/gregbond/i-asked-my-agents-one-question-and-got-three-new-rules-8fl"
+  ],
+  [
+   "Filippo Calabrese, Selli (DEV Community): My Laravel coding agents have Boost installed. They called it 17 times in 66 sessions",
+   "https://dev.to/dot_phil/my-laravel-coding-agents-have-boost-installed-they-called-it-17-times-in-66-sessions-4ha1"
+  ],
+  [
+   "Muhammad Umer Nadeem (DEV Community, project author): My deploy gate said GO when it had checked nothing",
+   "https://dev.to/mumernadeem/my-deploy-gate-said-go-when-it-had-checked-nothing-2ka3"
+  ],
+  [
+   "Sean Kwon (DEV Community): Our Approval Rule Made Careful Agents Easier to Fool",
+   "https://dev.to/seanjhkwon/our-approval-rule-made-careful-agents-easier-to-fool-32p5"
+  ],
+  [
+   "Ali Moradi (DEV Community): I Can Explain Every Hook in My Software Factory. I Can't Tell You If They Were Worth It",
+   "https://dev.to/alimoradi/i-can-explain-every-hook-in-my-software-factory-i-cant-tell-you-if-they-were-worth-it-l2i"
+  ],
+  [
+   "InfoQ: Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+   "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/"
+  ],
+  [
+   "Lior-Altarescu (DEV Community, project author): Your PostgreSQL Migration Passed CI. It Still Deleted Production Data.",
+   "https://dev.to/datanerd/your-postgresql-migration-passed-ci-it-still-deleted-production-data-3hmp"
+  ],
+  [
+   "@SparkeyAI: Median cycle time of coding-agent pull requests (X)",
+   "https://x.com/SparkeyAI/status/2138456377974546788"
+  ],
+  [
+   "@borgalrnz: Auditing a year of coding-agent sessions (X)",
+   "https://x.com/borgalrnz/status/2138621553650684020"
+  ]
+ ],
+ "title": "No Proof, No Green Light",
+ "description": "A factory merging 1,386 pull requests a month, PayPal's multi-agent rewrite, AI-only code review, and why self-improving software factories need verifiable evidence before merging or deploying."
+}
